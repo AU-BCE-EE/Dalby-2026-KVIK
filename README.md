@@ -1,6 +1,8 @@
-# Dalby-2025-KVIK
+# Dalby-2026-KVIK
 This repositroy contains code, data and models for calculating greenhouse gas emission and mitigation of greenhouse gas emission in the report:
-Virkemidler til reduktion af klimagasser i landbruget. 2025, Kapitel 6: Husdyrgødning  
+Virkemidler til reduktion af klimagasser i landbruget. 2026, Kapitel 6: Husdyrgødning  
+
+The 2026 KVIK version is identical to 2025 except that biofilter has been added as a mitigation technology
 
 # Maintainer
 Frederik Rask Dalby.
